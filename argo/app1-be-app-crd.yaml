@@ -6,13 +6,9 @@ metadata:
 spec:
   project: app1-project
   source:
-    repoURL: https://github.com/CloudWithVarJosh/app1-backend-config.git
+    repoURL: https://github.com/sushitha-19/app1-backend-config.git
     targetRevision: HEAD
     path: backend
   destination:
     server: https://kubernetes.default.svc
     namespace: app1-ns
-  syncPolicy:
-    automated:
-      prune: true
-      selfHeal: true
